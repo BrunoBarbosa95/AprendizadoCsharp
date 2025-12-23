@@ -1,0 +1,150 @@
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\bin\Debug\Client_Base.exe.config
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\bin\Debug\Client_Base.exe
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\bin\Debug\Client_Base.pdb
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.csproj.AssemblyReference.cache
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Properties.Resources.resources
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.csproj.GenerateResource.cache
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.csproj.CoreCompileInputs.cache
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.exe
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.pdb
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.exe.config
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Login.resources
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Tela_principal.resources
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Buscar.resources
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Cliente.resources
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Fornecedor.resources
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Cliente.resources
+D:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Fornecedores.resources
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\Client_Base.exe.config
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\Client_Base.exe
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\Client_Base.pdb
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.csproj.AssemblyReference.cache
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.exe.config
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Buscar.resources
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Cliente.resources
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Fornecedor.resources
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Login.resources
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Cliente.resources
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Fornecedores.resources
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Properties.Resources.resources
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Tela_principal.resources
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.csproj.GenerateResource.cache
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.csproj.CoreCompileInputs.cache
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.exe
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.pdb
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Cliente_PJ.resources
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Cliente_PJ.resources
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\bin\Debug\Client_Base.exe.config
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\bin\Debug\Client_Base.exe
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\bin\Debug\Client_Base.pdb
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.csproj.AssemblyReference.cache
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Buscar.resources
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Cliente.resources
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Cliente_PJ.resources
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Fornecedor.resources
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Funcionário.resources
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Login.resources
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Cliente.resources
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Cliente_PJ.resources
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Fornecedores.resources
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Funcionarios.resources
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Properties.Resources.resources
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Tela_principal.resources
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.csproj.GenerateResource.cache
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.csproj.CoreCompileInputs.cache
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.exe
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.pdb
+G:\Curso técnico em informática\MÓDULO 3\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.exe.config
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\BCrypt.Net-Next.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\Google.Protobuf.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\MySql.Data.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Buffers.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.IO.Pipelines.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Memory.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\ZstdSharp.dll
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\BCrypt.Net-Next.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\Google.Protobuf.pdb
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\Google.Protobuf.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\MySql.Data.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Buffers.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.IO.Pipelines.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Memory.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Funcionario.resources
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Funcionario.resources
+C:\Users\bruno\Desktop\Client Base\Client_Base\Client_Base\obj\Debug\Client_B.7836C236.Up2Date
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\Client_Base.exe.config
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\Client_Base.exe
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\Client_Base.pdb
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\BCrypt.Net-Next.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\Google.Protobuf.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\MySql.Data.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Buffers.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.IO.Pipelines.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Memory.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\ZstdSharp.dll
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\BCrypt.Net-Next.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\Google.Protobuf.pdb
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\Google.Protobuf.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\MySql.Data.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Buffers.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.IO.Pipelines.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Memory.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.csproj.AssemblyReference.cache
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.exe.config
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Alterar_Senha.resources
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Cliente.resources
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Cliente_PJ.resources
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Fornecedor.resources
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Cadastrar_Funcionario.resources
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Login.resources
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Cliente.resources
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Cliente_PJ.resources
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Fornecedores.resources
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Listar_Funcionario.resources
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Properties.Resources.resources
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.Tela_principal.resources
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.csproj.GenerateResource.cache
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.csproj.CoreCompileInputs.cache
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_B.7836C236.Up2Date
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.exe
+C:\Users\bruno\Desktop\TENTATIVA\Client Base\Client_Base\Client_Base\obj\Debug\Client_Base.pdb

@@ -1,0 +1,89 @@
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\obj\Debug\Lista de compras.csproj.AssemblyReference.cache
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\obj\Debug\Lista_de_compras.Criar_Lista.resources
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\obj\Debug\Lista_de_compras.Tela_principal.resources
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\obj\Debug\Lista_de_compras.Properties.Resources.resources
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\obj\Debug\Lista de compras.csproj.GenerateResource.cache
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\obj\Debug\Lista de compras.csproj.CoreCompileInputs.cache
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\Lista de compras.exe.config
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\Lista de compras.exe
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\Lista de compras.pdb
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\obj\Debug\Lista de compras.exe
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\obj\Debug\Lista de compras.pdb
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\BouncyCastle.Cryptography.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\Google.Protobuf.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\K4os.Compression.LZ4.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\K4os.Hash.xxHash.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\MySql.Data.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Buffers.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.IO.Pipelines.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Memory.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Numerics.Vectors.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\ZstdSharp.dll
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\BouncyCastle.Cryptography.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\Google.Protobuf.pdb
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\Google.Protobuf.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\K4os.Compression.LZ4.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\K4os.Hash.xxHash.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\MySql.Data.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Buffers.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.IO.Pipelines.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Memory.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Numerics.Vectors.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio lista de compras\Lista de compras\Lista de compras\obj\Debug\Lista de.D6CEDC9C.Up2Date
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\Lista de compras.exe.config
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\Lista de compras.exe
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\Lista de compras.pdb
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\BouncyCastle.Cryptography.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\Google.Protobuf.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\K4os.Compression.LZ4.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\K4os.Compression.LZ4.Streams.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\K4os.Hash.xxHash.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\MySql.Data.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Buffers.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Configuration.ConfigurationManager.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.IO.Pipelines.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Memory.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Numerics.Vectors.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\ZstdSharp.dll
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\BouncyCastle.Cryptography.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\Google.Protobuf.pdb
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\Google.Protobuf.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\K4os.Compression.LZ4.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\K4os.Compression.LZ4.Streams.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\K4os.Hash.xxHash.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\MySql.Data.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Buffers.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Configuration.ConfigurationManager.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.IO.Pipelines.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Memory.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Numerics.Vectors.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\obj\Debug\Lista de compras.csproj.AssemblyReference.cache
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\obj\Debug\Lista de compras.exe.config
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\obj\Debug\Lista_de_compras.Criar_Lista.resources
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\obj\Debug\Lista_de_compras.Tela_principal.resources
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\obj\Debug\Lista_de_compras.Properties.Resources.resources
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\obj\Debug\Lista de compras.csproj.GenerateResource.cache
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\obj\Debug\Lista de compras.csproj.CoreCompileInputs.cache
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\obj\Debug\Lista de.D6CEDC9C.Up2Date
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\obj\Debug\Lista de compras.exe
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objeto\Exercicio Lista de compras2\Lista de compras\Lista de compras\obj\Debug\Lista de compras.pdb

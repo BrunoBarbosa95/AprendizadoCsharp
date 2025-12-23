@@ -1,0 +1,96 @@
+
+CREATE DATABASE client_base;
+USE client_base;
+
+-- Tabela de Usuários (Funcionários)
+CREATE TABLE IF NOT EXISTS Usuario (
+    ID_Usuario INT AUTO_INCREMENT PRIMARY KEY,
+    Login VARCHAR(50) NOT NULL UNIQUE,
+    SenhaHash VARCHAR(255) NOT NULL,
+    Nivel_Acesso VARCHAR(20) NOT NULL
+);
+
+
+
+INSERT INTO Usuario (Login, SenhaHash, Nivel_Acesso) 
+VALUES ('admin', '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4', 'Administrador');
+
+
+-- Tabela de Clientes Pessoa Física (PF)
+CREATE TABLE IF NOT EXISTS Cliente_PF (
+    ID_Cliente_PF INT AUTO_INCREMENT PRIMARY KEY,
+    Nome VARCHAR(100) NOT NULL,
+    CPF VARCHAR(14) NOT NULL UNIQUE,
+    E_mail VARCHAR(100),
+    Telefone_1 VARCHAR(20),
+    Telefone_2 VARCHAR(20),
+    CEP VARCHAR(10),
+    Logradouro VARCHAR(150),
+    Nº VARCHAR(10),
+    Bairro VARCHAR(50),
+    Cidade VARCHAR(50),
+    Estado VARCHAR(2),
+    Observacoes TEXT
+);
+
+-- Tabela de Clientes Pessoa Jurídica (PJ)
+CREATE TABLE IF NOT EXISTS Cliente_PJ (
+    ID_Cliente_PJ INT AUTO_INCREMENT PRIMARY KEY,
+    Razao_Social VARCHAR(150) NOT NULL,
+    CNPJ VARCHAR(18) NOT NULL UNIQUE,
+    E_mail VARCHAR(100),
+    Telefone_1 VARCHAR(20),
+    Telefone_2 VARCHAR(20),
+    CEP VARCHAR(10),
+    Logradouro VARCHAR(150),
+    Nº VARCHAR(10),
+    Bairro VARCHAR(50),
+    Cidade VARCHAR(50),
+    Estado VARCHAR(2),
+    Observacoes TEXT
+);
+
+-- Tabela de Fornecedores
+CREATE TABLE IF NOT EXISTS Fornecedor (
+    ID_Fornecedor INT AUTO_INCREMENT PRIMARY KEY,
+    Razao_Social VARCHAR(150) NOT NULL,
+    CNPJ VARCHAR(18) NOT NULL UNIQUE,
+    E_mail VARCHAR(100),
+    Telefone_1 VARCHAR(20),
+    Telefone_2 VARCHAR(20),
+    Observacoes TEXT
+);
+
+-- Tabela de Arquivos de Clientes PF
+CREATE TABLE IF NOT EXISTS Arquivos_Cliente_PF (
+    ID_Arquivo INT AUTO_INCREMENT PRIMARY KEY,
+    ID_Cliente_PF INT NOT NULL,
+    Nome_Arquivo VARCHAR(255) NOT NULL,
+    Tipo_Arquivo VARCHAR(10),
+    Tamanho_Arquivo_KB INT,
+    Dados LONGBLOB,
+    FOREIGN KEY (ID_Cliente_PF) REFERENCES Cliente_PF(ID_Cliente_PF) ON DELETE CASCADE
+);
+
+-- Tabela de Arquivos de Clientes PJ
+CREATE TABLE IF NOT EXISTS Arquivos_Cliente_PJ (
+    ID_Arquivo INT AUTO_INCREMENT PRIMARY KEY,
+    ID_Cliente_PJ INT NOT NULL,
+    Nome_Arquivo VARCHAR(255) NOT NULL,
+    Tipo_Arquivo VARCHAR(10),
+    Tamanho_Arquivo_KB INT,
+    Dados LONGBLOB,
+    FOREIGN KEY (ID_Cliente_PJ) REFERENCES Cliente_PJ(ID_Cliente_PJ) ON DELETE CASCADE
+);
+
+-- Tabela de Arquivos de Fornecedores
+CREATE TABLE IF NOT EXISTS Arquivos_Fornecedor (
+    ID_Arquivo INT AUTO_INCREMENT PRIMARY KEY,
+    ID_Fornecedor INT NOT NULL,
+    Nome_Arquivo VARCHAR(255) NOT NULL,
+    Tipo_Arquivo VARCHAR(10),
+    Tamanho_Arquivo_KB INT,
+    Dados LONGBLOB,
+    FOREIGN KEY (ID_Fornecedor) REFERENCES Fornecedor(ID_Fornecedor) ON DELETE CASCADE
+);
+

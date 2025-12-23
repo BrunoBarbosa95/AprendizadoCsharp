@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC8C914-E236-4BFA-AFD8-265EC66AFE39}|Lista de compras\\Lista de compras.csproj|e:\\curso t\u00E9cnico em inform\u00E1tica\\m\u00F3dulo 3\\programa\u00E7\u00E3o orientada objeto\\exercicio lista de compras2\\lista de compras\\lista de compras\\criar_lista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC8C914-E236-4BFA-AFD8-265EC66AFE39}|Lista de compras\\Lista de compras.csproj|solutionrelative:lista de compras\\criar_lista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC8C914-E236-4BFA-AFD8-265EC66AFE39}|Lista de compras\\Lista de compras.csproj|E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\lista de compras\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DAC8C914-E236-4BFA-AFD8-265EC66AFE39}|Lista de compras\\Lista de compras.csproj|solutionrelative:lista de compras\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC8C914-E236-4BFA-AFD8-265EC66AFE39}|Lista de compras\\Lista de compras.csproj|E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\lista de compras\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC8C914-E236-4BFA-AFD8-265EC66AFE39}|Lista de compras\\Lista de compras.csproj|solutionrelative:lista de compras\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC8C914-E236-4BFA-AFD8-265EC66AFE39}|Lista de compras\\Lista de compras.csproj|E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\lista de compras\\criar_lista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DAC8C914-E236-4BFA-AFD8-265EC66AFE39}|Lista de compras\\Lista de compras.csproj|solutionrelative:lista de compras\\criar_lista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC8C914-E236-4BFA-AFD8-265EC66AFE39}|Lista de compras\\Lista de compras.csproj|E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\lista de compras\\lista_de_compras.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC8C914-E236-4BFA-AFD8-265EC66AFE39}|Lista de compras\\Lista de compras.csproj|solutionrelative:lista de compras\\lista_de_compras.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAC8C914-E236-4BFA-AFD8-265EC66AFE39}|Lista de compras\\Lista de compras.csproj|E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\lista de compras\\item_compra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAC8C914-E236-4BFA-AFD8-265EC66AFE39}|Lista de compras\\Lista de compras.csproj|solutionrelative:lista de compras\\item_compra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lista de compras\\Database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Database.cs",
+              "DocumentMoniker": "E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Database.cs",
+              "RelativeDocumentMoniker": "Lista de compras\\Database.cs",
+              "ToolTip": "E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Database.cs",
+              "RelativeToolTip": "Lista de compras\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T23:32:52.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Form1.cs",
+              "RelativeDocumentMoniker": "Lista de compras\\Form1.cs",
+              "ToolTip": "G:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T16:33:35.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Form1.cs",
+              "RelativeDocumentMoniker": "Lista de compras\\Form1.cs",
+              "ToolTip": "E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Form1.cs",
+              "RelativeToolTip": "Lista de compras\\Form1.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T19:01:34.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Criar_Lista.cs [Design]",
+              "DocumentMoniker": "E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Criar_Lista.cs",
+              "RelativeDocumentMoniker": "Lista de compras\\Criar_Lista.cs",
+              "ToolTip": "E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Criar_Lista.cs [Design]",
+              "RelativeToolTip": "Lista de compras\\Criar_Lista.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T16:55:34.462Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Criar_Lista.cs",
+              "DocumentMoniker": "E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Criar_Lista.cs",
+              "RelativeDocumentMoniker": "Lista de compras\\Criar_Lista.cs",
+              "ToolTip": "E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Criar_Lista.cs",
+              "RelativeToolTip": "Lista de compras\\Criar_Lista.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T19:29:13.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Lista_De_Compras.cs",
+              "DocumentMoniker": "E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Lista_De_Compras.cs",
+              "RelativeDocumentMoniker": "Lista de compras\\Lista_De_Compras.cs",
+              "ToolTip": "G:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Lista_De_Compras.cs*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T18:59:18.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Item_Compra.cs",
+              "DocumentMoniker": "E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Item_Compra.cs",
+              "RelativeDocumentMoniker": "Lista de compras\\Item_Compra.cs",
+              "ToolTip": "E:\\Curso t\u00E9cnico em inform\u00E1tica\\M\u00D3DULO 3\\Programa\u00E7\u00E3o orientada objeto\\Exercicio Lista de compras2\\Lista de compras\\Lista de compras\\Item_Compra.cs",
+              "RelativeToolTip": "Lista de compras\\Item_Compra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T19:00:00.762Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

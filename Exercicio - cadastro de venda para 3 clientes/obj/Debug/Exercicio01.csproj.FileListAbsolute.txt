@@ -1,0 +1,7 @@
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objetos\Lista de exercicios 03\Exercicio01\bin\Debug\Exercicio01.exe.config
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objetos\Lista de exercicios 03\Exercicio01\bin\Debug\Exercicio01.exe
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objetos\Lista de exercicios 03\Exercicio01\bin\Debug\Exercicio01.pdb
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objetos\Lista de exercicios 03\Exercicio01\obj\Debug\Exercicio01.csproj.AssemblyReference.cache
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objetos\Lista de exercicios 03\Exercicio01\obj\Debug\Exercicio01.csproj.CoreCompileInputs.cache
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objetos\Lista de exercicios 03\Exercicio01\obj\Debug\Exercicio01.exe
+E:\Curso técnico em informática\MÓDULO 3\Programação orientada objetos\Lista de exercicios 03\Exercicio01\obj\Debug\Exercicio01.pdb
